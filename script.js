@@ -15,10 +15,10 @@ const challenges = {
     },
 
     "ZEBFWEH": {
-        number: "2",
-        title: "E G G",
-        description: "Cook an egg in a way nobody else in the Quiz Victims GC has.",
-        modifier: "Modifier: Double Points"
+        number: "3",
+        title: "BLASTING THE PAST",
+        description: "Get 5 non-English speaking strangers to do a Willem DaFoe pose with you.",
+        modifier: "Modifier: None"
     },
 
     "ENDRYLFWEH": {
