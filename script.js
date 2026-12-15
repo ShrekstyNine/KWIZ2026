@@ -22,10 +22,10 @@ const challenges = {
     },
 
     "ENDRYLFWEH": {
-        number: "1",
-        title: "STARTING WITH A CLASSIC",
-        description: "Provide a fit pic with an album recommendation, making the two of them match.",
-        modifier: "Modifier: None"
+        number: "2",
+        title: "E G G",
+        description: "Cook an egg in a way nobody else in the Quiz Victims GC has",
+        modifier: "Modifier: Limited Time - you have until December 22nd 2026 2:23pm to complete this challenge, otherwise you'll be sent back to the previous challenge."
     },
 
     "HAMZAFWEH": {
