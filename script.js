@@ -15,9 +15,9 @@ const challenges = {
     },
 
     "ZEBFWEH": {
-        number: "3",
-        title: "BLASTING THE PAST",
-        description: "Get 5 non-English speaking strangers to do a Willem DaFoe pose with you.",
+        number: "4",
+        title: "TRAINING ARC",
+        description: "Hit a new PR on the big 3 (Squat, Deadlift and Bench Press).",
         modifier: "Modifier: None"
     },
 
