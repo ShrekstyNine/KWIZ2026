@@ -25,7 +25,7 @@ const challenges = {
         number: "2",
         title: "E G G",
         description: "Cook an egg in a way nobody else in the Quiz Victims GC has",
-        modifier: "Modifier: Limited Time - you have until December 22nd 2026 2:23pm to complete this challenge, otherwise you'll be sent back to the previous challenge."
+        modifier: "Modifier: Limited Time - you have until December 30th 2026 11:10pm to complete this challenge, otherwise you'll be sent back to the previous challenge."
     },
 
     "HAMZAFWEH": {
