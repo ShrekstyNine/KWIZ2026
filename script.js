@@ -15,10 +15,10 @@ const challenges = {
     },
 
     "ZEBFWEH": {
-        number: "4",
-        title: "TRAINING ARC",
-        description: "Hit a new PR on the big 3 (Squat, Deadlift and Bench Press).",
-        modifier: "Modifier: None"
+        number: "5",
+        title: "BUNDLE OF JOY",
+        description: "Age regress while either: clubbing in the La Feria Club/at the Termas Geometricas in Panguipulli/wine tasting in the Casablanca Valley.",
+        modifier: "Modifier: Limited Time - you have until December 30th 2026 22:40pm to complete this challenge, otherwise you'll be sent back to the previous challenge."
     },
 
     "ENDRYLFWEH": {
